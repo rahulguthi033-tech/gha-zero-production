@@ -1,10 +1,8 @@
 name: CI DEMO
-
 on:
   push:
     branches:
       - main
-
 jobs:
   test:
     name: Demo CI Job
@@ -15,6 +13,4 @@ jobs:
         run: echo "This is demo pipeline"
 
       - name: Check User Details
-        env:
-          GITHUB_USER: ${{ github.actor }}
-        run: echo "GitHub User: $GITHUB_USER"
+        run: echo "GitHub User: ${{ github.actor }}"
