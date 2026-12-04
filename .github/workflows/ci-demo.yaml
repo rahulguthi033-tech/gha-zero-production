@@ -1,14 +1,19 @@
+
 name: CI DEMO
 
 on:
   push:
+    branches:
+      - main
 
 jobs:
   test:
+    name: Demo CI Job
     runs-on: ubuntu-22.04
+
     steps:
       - name: Demo Pipeline
         run: echo "This is demo pipeline"
 
-      - name: Check user details
-        run: echo "GitHub User: ${GITHUB_ACTOR}"
+      - name: Check User Details
+        run: echo "GitHub User: $GITHUB_ACTOR"
